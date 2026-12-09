@@ -5,5 +5,40 @@
   "width": 1280,
   "height": 720,
   "players": 1,
-  "controls": ["dpad", "a", "b", "x", "y", "start"]
+  "controls": [
+    "dpad",
+    "a",
+    "b",
+    "x",
+    "y",
+    "start"
+  ],
+  "title": "Blocks 4",
+  "description": "A falling-block puzzle game written by hand in WebAssembly text: seven-piece bags, wall kicks, a ghost piece, four-line clears and its own three-voice soundtrack, all in about 5 KB of wasm at 1280x720.",
+  "author": "Luis Montes",
+  "art": {
+    "icon": "art/icon.png",
+    "cover": "art/cover.png",
+    "background": "art/background.png",
+    "logo": "art/logo.png",
+    "title": "art/title.png",
+    "screenshots": [
+      {
+        "path": "art/screenshot-1.png",
+        "label": "A long bar falls toward the open well beside a tall stack"
+      },
+      {
+        "path": "art/screenshot-2.png",
+        "label": "Level 3: a long bar lines up over the last open column"
+      },
+      {
+        "path": "art/screenshot-3.png",
+        "label": "Just after a four-line clear, the stack four rows lower"
+      },
+      {
+        "path": "art/screenshot-4.png",
+        "label": "Level 2: the stack has climbed nearly to the top of the well"
+      }
+    ]
+  }
 }

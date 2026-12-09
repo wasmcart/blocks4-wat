@@ -1,0 +1,13 @@
+{
+  "icon": "icon.png",
+  "cover": "cover.png",
+  "background": "background.png",
+  "logo": "logo.png",
+  "title": "title.png",
+  "screenshots": [
+    { "path": "screenshot-1.png", "label": "A long bar falls toward the open well beside a tall stack" },
+    { "path": "screenshot-2.png", "label": "Level 3: a long bar lines up over the last open column" },
+    { "path": "screenshot-3.png", "label": "Just after a four-line clear, the stack four rows lower" },
+    { "path": "screenshot-4.png", "label": "Level 2: the stack has climbed nearly to the top of the well" }
+  ]
+}
