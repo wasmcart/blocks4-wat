@@ -23,7 +23,8 @@ async function call(tool, args) {
   return j;
 }
 
-const NAMES = [[1, 'a'], [2, 'b'], [256, 'up'], [512, 'down'], [1024, 'left'], [2048, 'right'], [64, 'start']];
+// romdev names pad buttons by position: south is wasmcart's A, east its B.
+const NAMES = [[1, 'south'], [2, 'east'], [256, 'up'], [512, 'down'], [1024, 'left'], [2048, 'right'], [64, 'start']];
 function port(mask) { const p = {}; for (const [bit, n] of NAMES) if (mask & bit) p[n] = true; return p; }
 const steps = [];
 for (const m of schedule) {
